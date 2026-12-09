@@ -1,68 +1,23 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/tsepg.xml.gz"
-# Generated: 2026-12-09 05:38:35 PM
+# Generated: 2026-12-10 02:02:40 AM
 
-#EXTINF:-1 tvg-id="9236877888" tvg-name="Odisha FC vs FC Goa - 9 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg" group-title="SONY LIVE: MG Indian Super League 2026-27", Hindi FHD
-#HS-SONY-ID:1090558146
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2022316/Footlive0912/HIN/master.m3u8?hdnea=exp=1796875322~acl=/*~id=80978794734065648024758749853671~hmac=d0edef8f915e4d92d40a1ff48c81c112708a2e9f0fceeeefe5024e77bbbd522a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="6644312541" tvg-name="Odisha FC vs FC Goa - 9 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg" group-title="SONY LIVE: MG Indian Super League 2026-27", ENGLISH FHD
-#HS-SONY-ID:1090558146
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796875322~acl=/*~id=80978794734065648024758749853671~hmac=d0edef8f915e4d92d40a1ff48c81c112708a2e9f0fceeeefe5024e77bbbd522a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-
-#EXTINF:-1 tvg-id="447026497" tvg-name="Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="SONY LIVE: MG Indian Super League 2026-27", Hindi FHD
-#HS-SONY-ID:1090558149
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2037139/Footlive0912/HIN/master.m3u8?hdnea=exp=1796875322~acl=/*~id=80978794734065648024758749853671~hmac=d0edef8f915e4d92d40a1ff48c81c112708a2e9f0fceeeefe5024e77bbbd522a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="9062977385" tvg-name="Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="SONY LIVE: MG Indian Super League 2026-27", Bengali FHD
-#HS-SONY-ID:1090558149
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2022322/Footlive0912/BEN/master.m3u8?hdnea=exp=1796875322~acl=/*~id=80978794734065648024758749853671~hmac=d0edef8f915e4d92d40a1ff48c81c112708a2e9f0fceeeefe5024e77bbbd522a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="1001639277" tvg-name="Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="SONY LIVE: MG Indian Super League 2026-27", ENGLISH FHD
-#HS-SONY-ID:1090558149
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796875322~acl=/*~id=80978794734065648024758749853671~hmac=d0edef8f915e4d92d40a1ff48c81c112708a2e9f0fceeeefe5024e77bbbd522a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-
-#EXTINF:-1 tvg-id="3472754563" tvg-name="PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Youth League 2026-27", ENGLISH FHD
-#HS-SONY-ID:1090558167
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796875322~acl=/*~id=80978794734065648024758749853671~hmac=d0edef8f915e4d92d40a1ff48c81c112708a2e9f0fceeeefe5024e77bbbd522a|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-
-#EXTINF:-1 tvg-id="9864943554" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="3465148188" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - ENGLISH - FHD
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869271~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=634dc9ab92d599d2a690526fc006b676a1de2a81de731f2e1848c30429a0efb3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="1619351129" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869953~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=ba3a1ab076c1e2487b9b96396fe1fd85ee34a776781c66a82a1bae964a55809c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="4692022384" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869275~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=e79da37b446c924538cf9b453c4d95b85cff5d71eb7ff6e38e186320411760c9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="6492819754" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869957~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=7070f5e695ca25b8e486607e5e9a4a1a5e711560f467d437807bd56df11f61e9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="4457329127" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - ENGLISH - Google DAI
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -70,23 +25,23 @@ https://sonymtmnew.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/GdXyj0gmRmGkNncprYKFBQ/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="756527980" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Hindi FHD
+#EXTINF:-1 tvg-id="5998638533" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - HINDI - FHD
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0912/HIN/master.m3u8?hdnea=exp=1796869272~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=aa9de61951e6c4cb92ff12657cc1e0e54b926edb2701ff2a43b54cc089bd96bf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="7041249754" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Hindi 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0912/HIN/master.m3u8?hdnea=exp=1796869954~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=d5cc4e58d01cc7c9b84493a8667bb60717b2456739e3358ed6bf9464512a1bd1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="9216992752" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - HINDI - 50FPS Ad-Free
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869276~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=d7e1efa7a289c42723654a082786bac992bf030d0926ea648ea391cded50b3db|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="9269277304" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Hindi Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869958~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=f006116cbde1c91f6541f7308fe4d3906c282273f2353abf96469210d9220b6f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="357720099" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - HINDI - Google DAI
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -94,23 +49,23 @@ https://sonymtmnew.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-80030
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/Vrn2Itc7TFm6YzQYNzhDzg/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="7948166776" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Telugu FHD
+#EXTINF:-1 tvg-id="2241935578" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - TELUGU - FHD
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive0912/TEL/master.m3u8?hdnea=exp=1796869273~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=f01330586286247ce7029c6578eb37ba8563fff4ec41908b11138d852cdf99f9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="9026525735" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Telugu 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive0912/TEL/master.m3u8?hdnea=exp=1796869955~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=8ffd147242f0b281cc44aef59b2eb9a4f6818ea99b2e39095623f0edaf2f4f99|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="9359567748" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - TELUGU - 50FPS Ad-Free
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869277~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=765462127848d425e47358e58bcfb6c67bf6bdf9be28ee28fca386b4ac72821f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="1725376569" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Telugu Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869960~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=53a30c638d8d294ec8d462e954cf8d1812a3590973b443e8dfd84d3a4d6bab63|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="4940238358" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - TELUGU - Google DAI
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -118,23 +73,23 @@ https://sonymtmnew.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-80030
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/4G_G6zLURAiPOM4qZQcSTg/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="8883706149" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Tamil FHD
+#EXTINF:-1 tvg-id="8183346985" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - TAMIL - FHD
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive0912/TAM/master.m3u8?hdnea=exp=1796869273~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=f01330586286247ce7029c6578eb37ba8563fff4ec41908b11138d852cdf99f9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="9502027191" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Tamil 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive0912/TAM/master.m3u8?hdnea=exp=1796869956~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=953b46f09e2341923db75f537904e2d83edb367ebfc056b4f4e1b7fcb73cec89|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="6369135630" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - TAMIL - 50FPS Ad-Free
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869278~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=9ec5f2143fb8e7fbb6fdf6b53691788f937e26499941afb87371e94cd9e562ea|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="6369042826" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Tamil Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869961~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=717e448606bc77e00207a64bfe24fb39ea371373532d90fac0273f6ba7c4e245|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="8965884070" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - TAMIL - Google DAI
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -142,23 +97,23 @@ https://sonymtmnew.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-80030
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/RTTpbIJBQVGaU86ZLdcz8Q/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="4334512527" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Kannada FHD
+#EXTINF:-1 tvg-id="9283168148" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - KANNADA - FHD
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120304/Footlive0912/KAN/master.m3u8?hdnea=exp=1796869274~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=1861d2c02b9ed5c417c94ce7229d445e33fd6ee4272ea6ce5094fe31b6acc432|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="7934268676" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Kannada 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120304/Footlive0912/KAN/master.m3u8?hdnea=exp=1796869956~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=953b46f09e2341923db75f537904e2d83edb367ebfc056b4f4e1b7fcb73cec89|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="1907299463" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - KANNADA - 50FPS Ad-Free
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869279~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=e48e4441fb59853be8f06ea7316158667c0cc7c782fa7639d79de75ffff9abd8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="4847957550" tvg-name="Arsenal FC vs Real Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", Kannada Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869961~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=717e448606bc77e00207a64bfe24fb39ea371373532d90fac0273f6ba7c4e245|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="9581233912" tvg-name="Arsenal FC vs Real Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live", Arsenal FC vs Real Madrid - KANNADA - Google DAI
 #HS-SONY-ID:1090558279
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -167,23 +122,23 @@ https://sonymtmnew.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/F_H8S5gzS56WKJiNDa1z5Q/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="5137673917" tvg-name="Liverpool vs FC Porto - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="6197598697" tvg-name="Liverpool vs FC Porto" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="Live", Liverpool vs FC Porto - ENGLISH - FHD
 #HS-SONY-ID:1090558290
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869280~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=9e08bab6a239836d78ad176b28072f9690888174c83e3a2fe65c4cad24c8da82|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="1358511879" tvg-name="Liverpool vs FC Porto - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869964~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=68aed0a9a88daff776a2a6bbd7ed7a5f1946a11126babd8a915c975576872a4d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="3089423424" tvg-name="Liverpool vs FC Porto" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="Live", Liverpool vs FC Porto - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558290
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869281~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=765235ee6ca934863231313c828ccef99781f3180ced5ab7a3c8348c3b8ec649|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="1881229945" tvg-name="Liverpool vs FC Porto - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869964~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=68aed0a9a88daff776a2a6bbd7ed7a5f1946a11126babd8a915c975576872a4d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="9315541890" tvg-name="Liverpool vs FC Porto" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="Live", Liverpool vs FC Porto - ENGLISH - Google DAI
 #HS-SONY-ID:1090558290
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -192,23 +147,23 @@ https://sonymtmnew.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/BGeiS6N2TkKrvT0V9rigmQ/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="7489108513" tvg-name="Borussia Dortmund vs Inter Milan - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="3555672470" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="Live", Borussia Dortmund vs Inter Milan - ENGLISH - FHD
 #HS-SONY-ID:1090558284
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2094590/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869283~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=de0952f5371972950fa0c0275e09b255ec59fba6479db4631e7be1cd42840b75|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="2576395708" tvg-name="Borussia Dortmund vs Inter Milan - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2094590/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869966~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=f09f5a89911a652a77a8a4495d803a9c796f9819cfa342d66f993a707306fad5|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="1876762401" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="Live", Borussia Dortmund vs Inter Milan - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558284
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869284~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=e1243d6fcbcdb182a2d05a7db30136774596bbd292d3e92ab43022880d313681|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="2118428643" tvg-name="Borussia Dortmund vs Inter Milan - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869967~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=2e7cfad42591fb1b7bcc50bb253a49d7c871aacfa2e06aa2906abde8dd7d8970|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="2954685785" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="Live", Borussia Dortmund vs Inter Milan - ENGLISH - Google DAI
 #HS-SONY-ID:1090558284
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -217,23 +172,23 @@ https://sonymtmnew.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/UmTNYsYFRtmJF4ZekHUwKg/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="7214595886" tvg-name="PSV vs Atlético de Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="1446803398" tvg-name="PSV vs Atlético de Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="Live", PSV vs Atlético de Madrid - ENGLISH - FHD
 #HS-SONY-ID:1090558291
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2037142/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869285~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=5214dd883b6dc301f98ab74e0be63c016fe05bb74a1c1560c6dbc7dae1adcb31|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="9776277718" tvg-name="PSV vs Atlético de Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2037142/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869969~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=58f1cb5a7c8abe8c0e33987f6cb8f0b0015bb3d6459a04388d12ed1c52f2865f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="8715988197" tvg-name="PSV vs Atlético de Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="Live", PSV vs Atlético de Madrid - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558291
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869287~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=b8d2b257fb0d05769b7c543c701524b0d2f21fe2601e9d3841ea912618c6f79f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="5191272948" tvg-name="PSV vs Atlético de Madrid - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869970~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=d7f921a66cd5ed7e21a68344cf355bc2ef06d1fa733fe8733cd9b09490816193|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="3474136522" tvg-name="PSV vs Atlético de Madrid" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="Live", PSV vs Atlético de Madrid - ENGLISH - Google DAI
 #HS-SONY-ID:1090558291
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -242,23 +197,23 @@ https://sonymtmnew.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/kNYmVDXYSUOiLueBMfLVXg/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="7017733312" tvg-name="LASK vs Fenerbahçe - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="5695946929" tvg-name="LASK vs Fenerbahçe" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="Live", LASK vs Fenerbahçe - ENGLISH - FHD
 #HS-SONY-ID:1090558285
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2105080/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869287~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=b8d2b257fb0d05769b7c543c701524b0d2f21fe2601e9d3841ea912618c6f79f|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="9568680468" tvg-name="LASK vs Fenerbahçe - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2105080/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869972~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=8af02eb12207d23a24bd3a100b5015ae64d259e29dd4dc75bfaafcf8f3335bc9|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="6820589168" tvg-name="LASK vs Fenerbahçe" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="Live", LASK vs Fenerbahçe - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558285
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869288~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=f3ed0ca6f3a51354659c1bf226dfedd88eebd8507aa1e8ba4d74a35ad5d84024|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="4198643093" tvg-name="LASK vs Fenerbahçe - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869973~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=1e24480722842a29e2d5bb8bc1e804c684b0971b8bceb46ba974c24fd0d9e828|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="7599679080" tvg-name="LASK vs Fenerbahçe" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="Live", LASK vs Fenerbahçe - ENGLISH - Google DAI
 #HS-SONY-ID:1090558285
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -267,23 +222,23 @@ https://sonymtmnew.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/Z_xy_8HzQq-BU6TlrgkE6g/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="8676162251" tvg-name="Stuttgart vs LOSC Lille - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="244337773" tvg-name="Stuttgart vs LOSC Lille" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="Live", Stuttgart vs LOSC Lille - ENGLISH - FHD
 #HS-SONY-ID:1090558293
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2037143/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869290~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=d9c525c37718e2c64718c325c2089167a3b5d9ca786fa5f2962e1c515ae09271|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="5957897960" tvg-name="Stuttgart vs LOSC Lille - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2037143/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869975~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=6181bfd30ae8da52b65fd4626c758e0730f8d51ba0b7ab6e29c69c616800c2a0|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="7778821818" tvg-name="Stuttgart vs LOSC Lille" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="Live", Stuttgart vs LOSC Lille - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558293
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869291~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=a5d90807f020c3e95dc2cf41ea6fe54687151e413448168b404338a6b3cd5da4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="3271687663" tvg-name="Stuttgart vs LOSC Lille - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869976~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=be6da8fe3d4636b318a12ab00dae15841e38b274216a33a0a153e7c34a60715b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="9738397325" tvg-name="Stuttgart vs LOSC Lille" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="Live", Stuttgart vs LOSC Lille - ENGLISH - Google DAI
 #HS-SONY-ID:1090558293
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -292,23 +247,23 @@ https://sonymtmnew.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/GaGNRRLhSWic5g5mYznzUQ/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="8028414681" tvg-name="Lens vs Bodø/Glimt - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH FHD
+#EXTINF:-1 tvg-id="2427593341" tvg-name="Lens vs Bodø/Glimt" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="Live", Lens vs Bodø/Glimt - ENGLISH - FHD
 #HS-SONY-ID:1090558292
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869292~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=591dcdb92d7399c817be030c22d9c6eb6f169a224b69cbe00c8d1839d1f62715|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="6711427936" tvg-name="Lens vs Bodø/Glimt - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH 50FPS Ad-Free
+https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0912/ENG/master.m3u8?hdnea=exp=1796869978~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=f5d05fc31cb4bd049bcf548a00b1fe8f04b9d665add8f77a72267290455d0adf|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="9588861405" tvg-name="Lens vs Bodø/Glimt" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="Live", Lens vs Bodø/Glimt - ENGLISH - 50FPS Ad-Free
 #HS-SONY-ID:1090558292
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonymtmnew.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869293~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=63fb46293138f5fe0e84800ef5a3cafc70072dad6c5f78a814bfb7bf060b0e82|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="3906595802" tvg-name="Lens vs Bodø/Glimt - 10 Dec 2026" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="SONY LIVE: UEFA Champions League 2026-27", ENGLISH Google DAI
+https://sonymtmnew.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?adstack=none&hdnea=exp=1796869979~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=ff3a4410903e2498b4915150261c81f1bb4d2c1e4b6b7b625f576c00cc3f0c88|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+#EXTINF:-1 tvg-id="8371062100" tvg-name="Lens vs Bodø/Glimt" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="Live", Lens vs Bodø/Glimt - ENGLISH - Google DAI
 #HS-SONY-ID:1090558292
 #HS-SONY-TYPE:LIVE
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
@@ -317,121 +272,65 @@ https://sonymtmnew.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-80030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
 https://dai.google.com/ssai/event/qjAy88CkTW-qdRQ2sHQhaA/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="3530526381" tvg-name="Upcoming - India vs Indonesia - DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO HLS
+#EXTINF:-1 tvg-id="5004243294" tvg-name="India vs Indonesia - DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg" group-title="Upcoming", India vs Indonesia - DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)
 #HS-SONY-ID:1090558678
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/HLS/4b87255c1eba47939072b996c749dcbc/1796796460/baseline-std-v4/U19_ASIA_CUP_INDIA_VS_INDONESIA_20_SEC_HOR_WOBUG_DATED_APP_09122026_hin_baseline-800300010.m3u8?hdnea=exp=1796890894~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=c79246e4f24bcd109adbb1ea6dcb6b0bd918360aec60d1409d471ad08558194e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="6571885160" tvg-name="Upcoming - India vs Indonesia - DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030753/1796653348551650_AC26_womens_U19_india_vs_indonesia_dated_landscape_thumb.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO MPD
-#HS-SONY-ID:1090558678
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonygnondrm.sonyliv.com/trailer/DASH/4b87255c1eba47939072b996c749dcbc/1796796460/baseline-std-v4/U19_ASIA_CUP_INDIA_VS_INDONESIA_20_SEC_HOR_WOBUG_DATED_APP_09122026_hin_baseline-800300010.mpd?hdnea=exp=1796890895~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=a2543706bcfe6ae3c920f560dc10b53c68b51d8538f9059cf10744423d72e4bb|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://streaming.sonyliv.com/trailer/HLS/4b87255c1eba47939072b996c749dcbc/1796796460/baseline-std-v4/U19_ASIA_CUP_INDIA_VS_INDONESIA_20_SEC_HOR_WOBUG_DATED_APP_09122026_hin_baseline-800300010.m3u8?hdnea=exp=1796891580~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=a891a59e1a075c0c20435ed30469941d089afa4a779cfc97b25dbaeef0809235|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="9968833871" tvg-name="Upcoming - Matchday 6 - UEFA Europa League 2026-27 (10 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778689163133_UEL26_Milan_vs_Sunderland_dated_landscape_thumb.jpg" group-title="SONY UPCOMING: Football", ENGLISH PROMO HLS
+#EXTINF:-1 tvg-id="4523585319" tvg-name="Matchday 6 - UEFA Europa League 2026-27 (10 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778689163133_UEL26_Milan_vs_Sunderland_dated_landscape_thumb.jpg" group-title="Upcoming", Matchday 6 - UEFA Europa League 2026-27 (10 Dec 10:00 AM IST)
 #HS-SONY-ID:1090558502
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/HLS/b0bf7752b6e14dd5b3158faddb665487/1796649460/baseline-std-v4/UEL_MD_6_PROMO_30_SEC_HOR_WOBUG_DATED_APP_eng_baseline-800300010.m3u8?hdnea=exp=1796890896~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=762879c1376721150218f6f832d6a9395be1f3429d4fc4a0f3517f1eec95342d|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="7530261479" tvg-name="Upcoming - Matchday 6 - UEFA Europa League 2026-27 (10 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030819/1796778689163133_UEL26_Milan_vs_Sunderland_dated_landscape_thumb.jpg" group-title="SONY UPCOMING: Football", ENGLISH PROMO MPD
-#HS-SONY-ID:1090558502
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/DASH/b0bf7752b6e14dd5b3158faddb665487/1796649460/baseline-std-v4/UEL_MD_6_PROMO_30_SEC_HOR_WOBUG_DATED_APP_eng_baseline-800300010.mpd?hdnea=exp=1796890897~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=c9b535f53731636b3043a4aa130142149f193dd211a4dc656f9ab4abd0465c92|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://sonygnondrm.sonyliv.com/trailer/HLS/b0bf7752b6e14dd5b3158faddb665487/1796649460/baseline-std-v4/UEL_MD_6_PROMO_30_SEC_HOR_WOBUG_DATED_APP_eng_baseline-800300010.m3u8?hdnea=exp=1796891582~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=2fddc17f95822edcf154680c88ec0ae8c4d415805fc15d2a8a7520d06e75062b|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="1007089088" tvg-name="Upcoming - UFC 335 - Oliveira vs Lopes" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg" group-title="SONY UPCOMING: Fight Sports", ENGLISH PROMO HLS
+#EXTINF:-1 tvg-id="8917294565" tvg-name="UFC 335 - Oliveira vs Lopes" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg" group-title="Upcoming", UFC 335 - Oliveira vs Lopes
 #HS-SONY-ID:1090557648
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/HLS/2f458797c99240548d0ae98eb68e9d0a/1796039572/baseline-std-v4/UFC_335_30_SEC_HOR_WOBUG_DATED_eng_baseline-800300010.m3u8?hdnea=exp=1796890898~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=2eec766f97e1ac5ea4cd84d8e5a19d95b736b43241a0271e5ebf1df4b57904ee|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="6424046230" tvg-name="Upcoming - UFC 335 - Oliveira vs Lopes" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030774/179671588034075_UFC_335_Oliveira_vs_Lopes_promo_DDT_landscape_thumb.jpg" group-title="SONY UPCOMING: Fight Sports", ENGLISH PROMO MPD
-#HS-SONY-ID:1090557648
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/DASH/2f458797c99240548d0ae98eb68e9d0a/1796039572/baseline-std-v4/UFC_335_30_SEC_HOR_WOBUG_DATED_eng_baseline-800300010.mpd?hdnea=exp=1796890899~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=b6331e657e85c51ffc43bdac3a4c7266e01b72c62f3be5af57b37c0589384309|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://streaming.sonyliv.com/trailer/HLS/2f458797c99240548d0ae98eb68e9d0a/1796039572/baseline-std-v4/UFC_335_30_SEC_HOR_WOBUG_DATED_eng_baseline-800300010.m3u8?hdnea=exp=1796891584~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=3b4c049954011f12a746983d19fb8bc9961362da9772974f579acf07f14dbd71|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="3902746190" tvg-name="Upcoming - Asia Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO HLS
+#EXTINF:-1 tvg-id="8054164341" tvg-name="Asia Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="Upcoming", Asia Cup 2027
 #HS-SONY-ID:1090557668
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/HLS/77e193200ac046a8b430bfc808098430/1796043300/baseline-std-v4/ASIA_CUP_2027_PROMO_55_SEC_HOR_WOBUG_DATED_APP_hin_baseline-800300010.m3u8?hdnea=exp=1796890901~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=2ce445af29124d6fb9f15faf01ee0d6be4744513fbd7b8fd4e0f6622b33ad732|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="8382647663" tvg-name="Upcoming - Asia Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO MPD
-#HS-SONY-ID:1090557668
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/DASH/77e193200ac046a8b430bfc808098430/1796043300/baseline-std-v4/ASIA_CUP_2027_PROMO_55_SEC_HOR_WOBUG_DATED_APP_hin_baseline-800300010.mpd?hdnea=exp=1796890902~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=9e8fdcdf942200dcaa1f6a958b44b2e1517d25ea55f176ec77633685cad71870|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://streaming.sonyliv.com/trailer/HLS/77e193200ac046a8b430bfc808098430/1796043300/baseline-std-v4/ASIA_CUP_2027_PROMO_55_SEC_HOR_WOBUG_DATED_APP_hin_baseline-800300010.m3u8?hdnea=exp=1796891585~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=8c598b58e993f9479a27953aa15969fe4590322a33b6068b3e1b0395311e03d7|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="6196952972" tvg-name="Upcoming - DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO HLS
+#EXTINF:-1 tvg-id="2192705111" tvg-name="DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg" group-title="Upcoming", DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)
 #HS-SONY-ID:1090558173
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/HLS/0752b5e89bc84600949745f17a624c85/1796308396/baseline-std-v4/U19_WOMEN_ASIA_CUP_45SEC_HOR_WOBUG_DATED_APP_03122026_hin_baseline-800300010.m3u8?hdnea=exp=1796890903~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=edf8868de69368bbde76b5b403810029ef97d1da430d598691ab1e166faa224e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="1586694581" tvg-name="Upcoming - DP World Women's U19 Asia Cup 2026 (11 Dec 10:00 AM IST)" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030573/1796309256084722_womens_u19_Asia_cup_landscape_thumbnail.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO MPD
-#HS-SONY-ID:1090558173
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/DASH/0752b5e89bc84600949745f17a624c85/1796308396/baseline-std-v4/U19_WOMEN_ASIA_CUP_45SEC_HOR_WOBUG_DATED_APP_03122026_hin_baseline-800300010.mpd?hdnea=exp=1796890903~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=edf8868de69368bbde76b5b403810029ef97d1da430d598691ab1e166faa224e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://sonygnondrm.sonyliv.com/trailer/HLS/0752b5e89bc84600949745f17a624c85/1796308396/baseline-std-v4/U19_WOMEN_ASIA_CUP_45SEC_HOR_WOBUG_DATED_APP_03122026_hin_baseline-800300010.m3u8?hdnea=exp=1796891586~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=cf604eb0ab3039091eb271266a8f38dd8545777825fcbd629fef3448c1990ab4|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="2408627528" tvg-name="Upcoming - MG Indian Super League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="SONY UPCOMING: Football", HINDI PROMO HLS
+#EXTINF:-1 tvg-id="2393404429" tvg-name="MG Indian Super League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="Upcoming", MG Indian Super League 2026-27
 #HS-SONY-ID:1090558161
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/HLS/78a6fff60c344ca990ec1bc1c81604f1/1796301427/baseline-std-v4/ISL_2026_27_30_SEC_HOR_REV_WOBUG_DATED_APP_03122026_hin_baseline-800300010.m3u8?hdnea=exp=1796890905~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=d5c70039363de06c13959fceaa887f336dcf386fa60eb3d07b3e00504e4aa55e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="5501251122" tvg-name="Upcoming - MG Indian Super League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg" group-title="SONY UPCOMING: Football", HINDI PROMO MPD
-#HS-SONY-ID:1090558161
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonygnondrm.sonyliv.com/trailer/DASH/78a6fff60c344ca990ec1bc1c81604f1/1796301427/baseline-std-v4/ISL_2026_27_30_SEC_HOR_REV_WOBUG_DATED_APP_03122026_hin_baseline-800300010.mpd?hdnea=exp=1796890906~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=e679aafc757fe112ddb8abcf99b03b0a2312765dc0934f76292f43b7cb391e53|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://streaming.sonyliv.com/trailer/HLS/78a6fff60c344ca990ec1bc1c81604f1/1796301427/baseline-std-v4/ISL_2026_27_30_SEC_HOR_REV_WOBUG_DATED_APP_03122026_hin_baseline-800300010.m3u8?hdnea=exp=1796891588~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=f8197ac36f52bad7229c1eae454f4de6385496a4b2282ab93cd1bb17cff9fa0e|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
 
-#EXTINF:-1 tvg-id="8154409328" tvg-name="Upcoming - DP World Asia Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO HLS
+#EXTINF:-1 tvg-id="4510423164" tvg-name="DP World Asia Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="Upcoming", DP World Asia Cup 2027
 #HS-SONY-ID:1090558174
 #HS-SONY-TYPE:UPCOMING
 #EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://sonygnondrm.sonyliv.com/trailer/HLS/3c0691dadcdf4996afebfa8f7834b54c/1796733075/baseline-std-v4/ASIA_CUP_2027_PROMO_45SEC_HOR_WOBUG_DATED_APP_08122026_hin_baseline-800300010.m3u8?hdnea=exp=1796890907~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=67b187c83b718ae870417389eab1ef359288a929d778c4ce456261036c60e2f2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
-#EXTINF:-1 tvg-id="3665826641" tvg-name="Upcoming - DP World Asia Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg" group-title="SONY UPCOMING: Cricket", HINDI PROMO MPD
-#HS-SONY-ID:1090558174
-#HS-SONY-TYPE:UPCOMING
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.sonyliv.com
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0
-https://streaming.sonyliv.com/trailer/DASH/3c0691dadcdf4996afebfa8f7834b54c/1796733075/baseline-std-v4/ASIA_CUP_2027_PROMO_45SEC_HOR_WOBUG_DATED_APP_08122026_hin_baseline-800300010.mpd?hdnea=exp=1796890909~acl=/*~id=65a0d7dc216d272a8845814ae8cd9eaa-1796847660703~hmac=5dbdbf0d5aeb75d03d57bd61a04967d5f45ede37699655c9c8e5bf869672f727|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
+https://streaming.sonyliv.com/trailer/HLS/3c0691dadcdf4996afebfa8f7834b54c/1796733075/baseline-std-v4/ASIA_CUP_2027_PROMO_45SEC_HOR_WOBUG_DATED_APP_08122026_hin_baseline-800300010.m3u8?hdnea=exp=1796891589~acl=/*~id=b36cba78240d8e6265e06df77dfd487c-1796848342199~hmac=ef9cf667205ec524d4a7d73c92d5677151c9f26ed5424cac3de9e6419fa3f60c|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com
